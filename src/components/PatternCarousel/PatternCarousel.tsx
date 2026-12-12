@@ -148,7 +148,7 @@ function PatternCarousel({ patternName }: PatternCarouselProps) {
                                             <img
                                                 src={patternSrc}
                                                 alt="Photo"
-                                                className="h-[90%] w-[90%] rounded-lg object-contain"
+                                                className="h-[90%] w-[90%] object-contain"
                                             />
                                         </div>
                                     }

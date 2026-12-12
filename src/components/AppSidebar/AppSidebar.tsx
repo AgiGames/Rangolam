@@ -55,7 +55,7 @@ function AppSidebar({ onClickRangoli, onClickKolam }: AppSidebarProps) {
                 </SidebarGroupLabel>
                 <SidebarMenu>
                     <SidebarMenuItem>
-                        <Tabs defaultValue="rangoli" orientation="vertical">
+                        <Tabs orientation="vertical">
                             <TabsList className="w-full">
                                 <TabsTrigger value="rangoli" onClick={(e) => {onClickRangoli(e)}}><Flower /> ரங்கோலி</TabsTrigger>
                                 <TabsTrigger value="kolam" onClick={(e) => { onClickKolam(e)}}><Grid3X3 /> கோலம்</TabsTrigger>
