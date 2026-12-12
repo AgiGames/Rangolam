@@ -35,7 +35,7 @@ function SettingsDrawer({ patternName, onSubmit }: PatternSettingsDrawerProps) {
 
     return (
         <Drawer swipeDirection="right">
-            <DrawerTrigger render={<Button variant="default" disabled={generating}/>}>
+            <DrawerTrigger render={<Button className="w-42.5 h-12.5 whitespace-normal text-wrap" variant="default" disabled={generating}/>}>
                 {
                     generating?
                         <>
