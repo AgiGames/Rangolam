@@ -16,7 +16,7 @@ export function Home() {
   const isMobile = useIsMobile();
 
   return (
-    <div className="inset-0 h-[100vh] w-[100vw] bg-teal-50 bg-[url('/rangolam-pattern.svg')] bg-repeat bg-size-[100px_100px] animate-[move_20s_linear_infinite]">
+    <div className="inset-0 h-[100vh] w-[100vw] bg-teal-50 bg-[url('./assets/rangolam-pattern.svg')] bg-repeat bg-size-[100px_100px] animate-[move_20s_linear_infinite]">
         <div className="z-10 h-full w-full backdrop-blur-[5px] backdrop-brightness-70 p-25 flex items-center justify-center">
             <Card className="outline-1 shadow-2xl pt-0 pb-0">
                 <CardHeader className="pt-5">

@@ -32,11 +32,9 @@ import { Button } from "../ui/button"
 
 import { FaGithub } from "react-icons/fa";
 import type { AppSidebarProps } from "./types";
-import { useState } from "react"
 import { useNavigate } from "react-router-dom"
 
 function AppSidebar({ onClickRangoli, onClickKolam }: AppSidebarProps) {
-    const [selectedMode, setSelectedMode] = useState("rangoli");
     const navigate = useNavigate();
 
     return (
@@ -57,10 +55,10 @@ function AppSidebar({ onClickRangoli, onClickKolam }: AppSidebarProps) {
                 </SidebarGroupLabel>
                 <SidebarMenu>
                     <SidebarMenuItem>
-                        <Tabs defaultValue={selectedMode} orientation="vertical">
+                        <Tabs defaultValue="rangoli" orientation="vertical">
                             <TabsList className="w-full">
-                                <TabsTrigger value="rangoli" onClick={(e) => {setSelectedMode("rangoli"); onClickRangoli(e)}}><Flower /> ரங்கோலி</TabsTrigger>
-                                <TabsTrigger value="kolam" onClick={(e) => {setSelectedMode("kolam"); onClickKolam(e)}}><Grid3X3 /> கோலம்</TabsTrigger>
+                                <TabsTrigger value="rangoli" onClick={(e) => {onClickRangoli(e)}}><Flower /> ரங்கோலி</TabsTrigger>
+                                <TabsTrigger value="kolam" onClick={(e) => { onClickKolam(e)}}><Grid3X3 /> கோலம்</TabsTrigger>
                             </TabsList>
                         </Tabs>
                     </SidebarMenuItem>
